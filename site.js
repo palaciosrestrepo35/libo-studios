@@ -1,6 +1,6 @@
 /* Lo que comparten todas las páginas: menú, año del pie, halo de tarjetas,
    títulos que flotan con el scroll y el formulario que abre WhatsApp. */
-const WA = '573154192623';
+const WA = '573001330378';
 
 // el formulario arma el mensaje y abre WhatsApp con todo ya escrito
 function waMessage(f, en) {

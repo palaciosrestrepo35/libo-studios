@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 // el dominio vive aquí; al cambiarlo, también en index.html y robots.txt
 export const BASE = 'https://libostudios.space';
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const WA = '573154192623';
+const WA = '573001330378';
 
 export const NAV = [
   ['estudio', 'Estudio'], ['servicios', 'Servicios'], ['proyectos', 'Proyectos'],
@@ -202,7 +202,7 @@ ${withCodeVideo(withHero(body.trim(), top, t))}
       <div>
         <h2 class="fh">${t.contactTitle}</h2>
         <ul>
-          <li><a href="https://wa.me/${WA}">WhatsApp +57 315 419 2623</a></li>
+          <li><a href="https://wa.me/${WA}">WhatsApp +57 300 133 0378</a></li>
           <li>Medellín, Antioquia, Colombia</li>
           <li><a href="mailto:palaciosrestrepo35@gmail.com">palaciosrestrepo35@gmail.com</a></li>
           <li>${t.meet}</li>
